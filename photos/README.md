@@ -19,7 +19,7 @@ Gallery order: featured first (in `cakes.csv` order), then newest photo first, t
 
 ## What's here
 
-- `originals/`: full-size photos as uploaded. The 249 from the Wix site were copied on 2026-12-20.
+- `originals/` (not in git; backup in OneDrive `Personal/Family/Alanna/website/photo originals/`): full-size photos as uploaded. The 249 from the Wix site were copied on 2026-12-20.
 - `web/lg/` (1600 px on the long edge) and `web/sm/` (640 px): what the pages load. WebP, upright,
   camera data removed (no phone details or locations). PNGs are lossless so the logo stays sharp.
 - `cakes.csv`: one row per cake (see the top of `tools/photos.py` for the columns). `filters.csv`: filter buttons.
