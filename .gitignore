@@ -1,0 +1,10 @@
+# Full-size photos: large, and phone photos can hold the location they were taken. Only this Mac has them
+# (back them up separately); the site uses photos/web/, which has camera data stripped.
+photos/originals/
+# Wix names of the old photos: some contain customer names.
+photos/photos.json
+# Working files of tools/photos.py
+photos/incoming/
+photos/new-photos.html
+.DS_Store
+__pycache__/
