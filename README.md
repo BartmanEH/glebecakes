@@ -13,6 +13,9 @@ replacing the old Wix site "sugar".
   `reviews/` (home), and the five `*-cake-gallery/` pages, which open the gallery with that filter
   (`/?filter=kids#cakes`). Any other old address shows `404.html`, which returns home after 3 seconds.
 
+- Cart teaser: a card under the gallery links to The Sugar Cart, Alanna's porch treats page (repo
+  BartmanEH/sugar-cart, now https://bartmaneh.github.io/sugar-cart/, later https://cart.glebecakes.com/). `cart.svg` is its badge.
+
 Preview locally: `python3 -m http.server 8792 --directory .` and open http://127.0.0.1:8792/
 
 ## State (2026-12-20)
@@ -28,7 +31,9 @@ Preview locally: `python3 -m http.server 8792 --directory .` and open http://127
 
 ## Before going public
 
-- After the domain moves: verify glebecakes.com in Google Search Console and Bing Webmaster Tools, submit
+- After the domain moves: switch the cart card's link to https://cart.glebecakes.com/ (and the cart page's cake link to
+  https://www.glebecakes.com/).
+- Also after the domain moves: verify glebecakes.com in Google Search Console and Bing Webmaster Tools, submit
   `sitemap.xml`, and check a shared link with Facebook's Sharing Debugger.
 
 - Bart or Alanna check the cake descriptions (written from the photos).
