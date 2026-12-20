@@ -17,7 +17,8 @@ Preview locally: `python3 -m http.server 8792 --directory .` and open http://127
 
 ## State (2026-12-20)
 
-- Draft only, not online. This repo is private; GitHub Pages and the domain are not set up.
+- Draft for review, online since 2026-12-20 at https://bartmaneh.github.io/glebecakes/ (repo public, GitHub Pages
+  from `main`, root). glebecakes.com still shows the old Wix site; the domain is not moved yet (no CNAME file).
 - Full-size photos (`photos/originals/`, 208 MB) and `photos/photos.json` (old Wix names, some with customer
   names) are deliberately not in git: they are on Bart's work Mac and backed up (2026-12-20, all 249 checked) in OneDrive
   `Personal/Family/Alanna/website/photo originals/` (its README.txt says how to restore). Copy new originals there too.
