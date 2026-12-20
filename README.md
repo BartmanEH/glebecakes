@@ -14,14 +14,16 @@ replacing the old Wix site "sugar".
   (`/?filter=kids#cakes`). Any other old address shows `404.html`, which returns home after 3 seconds.
 
 - Cart teaser: a card under the gallery links to The Sugar Cart, Alanna's porch treats page (repo
-  BartmanEH/sugar-cart, now https://bartmaneh.github.io/sugar-cart/, later https://cart.glebecakes.com/). `cart.svg` is its badge.
+  BartmanEH/sugar-cart, https://cart.glebecakes.com/). `cart.svg` is its badge.
 
 Preview locally: `python3 -m http.server 8792 --directory .` and open http://127.0.0.1:8792/
 
 ## State (2026-12-20)
 
-- Draft for review, online since 2026-12-20 at https://bartmaneh.github.io/glebecakes/ (repo public, GitHub Pages
-  from `main`, root). glebecakes.com still shows the old Wix site; the domain is not moved yet (no CNAME file).
+- Live at https://www.glebecakes.com/ since 2026-12-20 (GitHub Pages from `main`, root; `CNAME` file). The bare
+  glebecakes.com forwards to www. DNS: name servers at WordPress.com (Automattic, the registrar, Bart's account; switched
+  from Wix 2026-12-20): apex A/AAAA = GitHub Pages addresses, www and cart = CNAME bartmaneh.github.io. No email on the domain.
+  The old Wix site "sugar" stays at its Wix address until Premium lapses 2027-01-15 (auto renew off).
 - Full-size photos (`photos/originals/`, 208 MB) and `photos/photos.json` (old Wix names, some with customer
   names) are deliberately not in git: they are on Bart's work Mac and backed up (2026-12-20, all 249 checked) in OneDrive
   `Personal/Family/Alanna/website/photo originals/` (its README.txt says how to restore). Copy new originals there too.
@@ -31,9 +33,7 @@ Preview locally: `python3 -m http.server 8792 --directory .` and open http://127
 
 ## Before going public
 
-- After the domain moves: switch the cart card's link to https://cart.glebecakes.com/ (and the cart page's cake link to
-  https://www.glebecakes.com/).
-- Also after the domain moves: verify glebecakes.com in Google Search Console and Bing Webmaster Tools, submit
+- Now that the domain has moved: verify glebecakes.com in Google Search Console and Bing Webmaster Tools, submit
   `sitemap.xml`, and check a shared link with Facebook's Sharing Debugger.
 
 - Bart or Alanna check the cake descriptions (written from the photos).
