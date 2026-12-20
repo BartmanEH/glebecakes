@@ -7,6 +7,12 @@ replacing the old Wix site "sugar".
 - `cakes.js`: the gallery list, **made by** `tools/photos.py` from `photos/cakes.csv` and `photos/filters.csv`.
 - `photos/`: see `photos/README.md` for adding new cake photos (`python3 tools/photos.py add`).
 
+- Search and sharing: `index.html`'s head has the canonical address (https://www.glebecakes.com/), link-preview
+  tags with `og.jpg` (1200x630: owl, teapot, horse), and Bakery details for Google (JSON-LD). `sitemap.xml`, `robots.txt`.
+- Old Wix addresses still in search results forward to the new page: `about/`, `menu/` (gallery), `pricing/`,
+  `reviews/` (home), and the five `*-cake-gallery/` pages, which open the gallery with that filter
+  (`/?filter=kids#cakes`). Any other old address shows `404.html`, which returns home after 3 seconds.
+
 Preview locally: `python3 -m http.server 8792 --directory .` and open http://127.0.0.1:8792/
 
 ## State (2026-12-20)
@@ -20,6 +26,9 @@ Preview locally: `python3 -m http.server 8792 --directory .` and open http://127
   Automattic (renews 2027-02-15), DNS pointing at Wix. Go live before 2027-01-15: Pages on, then DNS at Automattic.
 
 ## Before going public
+
+- After the domain moves: verify glebecakes.com in Google Search Console and Bing Webmaster Tools, submit
+  `sitemap.xml`, and check a shared link with Facebook's Sharing Debugger.
 
 - Bart or Alanna check the cake descriptions (written from the photos).
 - Self-host the fonts (now loaded from Google).

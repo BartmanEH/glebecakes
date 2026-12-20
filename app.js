@@ -53,7 +53,10 @@ const draw = g => {
   const b = document.createElement("button"); b.type = "button"; b.dataset.g = g; b.textContent = t;
   b.onclick = () => draw(g); $("filters").append(b);
 });
-draw("");
+/* BEFORE: always opened on All. WHY: old Wix gallery addresses (e.g. /kids-cake-gallery) forward here with
+   ?filter=kids so they land on the same cakes (2026-12-20). NOW: ?filter=<key> picks that filter. */
+const asked = new URLSearchParams(location.search).get("filter");
+draw(FILTERS.some(([g]) => g === asked) ? asked : "");
 
 /* Large photo */
 const open = i => { at = (i + list.length) % list.length; const c = list[at];
