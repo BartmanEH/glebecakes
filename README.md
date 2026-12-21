@@ -36,8 +36,10 @@ Preview locally: `python3 -m http.server 8792 --directory .` and open http://127
 ## Before going public
 
 - Google Search Console: done 2026-12-20 in Bart's Google account (domain property glebecakes.com, covers www and cart;
-  DNS TXT google-site-verification record at WordPress.com; sitemap submitted, read OK). Still to do: Bing Webmaster
-  Tools (can import from Search Console), and check a shared link with Facebook's Sharing Debugger.
+  DNS TXT google-site-verification record at WordPress.com; sitemap submitted, read OK). Bing Webmaster
+  Tools: done 2026-12-20, imported from Search Console (signed in with the same Google account, read-only access to
+  Search Console granted), site https://glebecakes.com/, sitemap submitted by hand. Still to do: check a shared link
+  with Facebook's Sharing Debugger.
 
 - Bart or Alanna check the cake descriptions (written from the photos).
 - Test the "Write the email" quote button.
