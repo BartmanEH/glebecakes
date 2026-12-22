@@ -1,6 +1,6 @@
 const $ = id => document.getElementById(id), root = document.documentElement;
-/* 2026-12-22: the photo viewer's img is made here, not in index.html: an empty <img> in the page made Facebook
-   warn "Invalid Image Content Type" (it reads a missing src as the page's own address). */
+/* 2026-12-22: the photo viewer's img is made here, not in index.html, so the page never holds an img with no src
+   (bad markup; first suspected for a Facebook warning, which turned out to be Facebook's own record). */
 $("box").prepend(Object.assign(document.createElement("img"), { id: "boxImg", alt: "" }));
 /* BEFORE: Wix image addresses sized by Wix. NOW (2026-12-20): local web copies,
    "lg" = 1600 px and "sm" = 640 px on the long edge, made from photos/originals. */

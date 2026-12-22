@@ -39,9 +39,12 @@ Preview locally: `python3 -m http.server 8792 --directory .` and open http://127
   DNS TXT google-site-verification record at WordPress.com; sitemap submitted, read OK). Bing Webmaster
   Tools: done 2026-12-20, imported from Search Console (signed in with the same Google account, read-only access to
   Search Console granted), site https://glebecakes.com/, sitemap submitted by hand. Facebook Sharing Debugger: checked
-  2026-12-22. Its "Invalid Image Content Type" warning came from two `<img>` tags with no src (the hero photo and the
-  photo viewer's picture), which Facebook reads as pictures at the page's own address. The hero now has a real src, and
-  app.js creates the viewer's img. Rule: never leave an `<img>` without src in the HTML.
+  2026-12-22. It warns "Invalid Image Content Type" (og:image = the home page, 78x27, 0 bytes) for
+  https://www.glebecakes.com/ only. Proven NOT our page: an exact copy without og:url at a new address (fbtest/t1.html,
+  since removed) passed with og.jpg read correctly; og:url sends Facebook to its stored record for the root address,
+  which keeps a broken image entry from the Wix days. Shared cards still show the right picture. Decided (Bart): keep
+  og:url on the root, no workaround; recheck about 2027-01-22 (reminder set), report to Meta if still there.
+  Two empty-src `<img>` tags were fixed along the way (hero now has a src, app.js creates the viewer's img); not the cause.
 
 - Bart or Alanna check the cake descriptions (written from the photos).
 - Test the "Write the email" quote button.
