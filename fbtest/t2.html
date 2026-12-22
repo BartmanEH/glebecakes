@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sugar: Cakes by Alanna | Custom cakes in Alta Vista, Ottawa</title>
+<meta name="description" content="Custom sculpted, wedding and birthday cakes made to order by Alanna in Alta Vista, Ottawa.">
+<!-- Search and sharing (2026-12-20): canonical address, link previews, business details for Google. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sugar: Cakes by Alanna">
+<meta property="og:title" content="Sugar: Cakes by Alanna | Custom cakes in Ottawa">
+<meta property="og:description" content="Sculpted, wedding and birthday cakes made to order in Alta Vista, Ottawa. Every cake is custom.">
+<!-- 2026-12-20: tried og.jpg?v=2 to clear Facebook's "Invalid Image Content Type" warning; it didn't help, so back to og.jpg.
+     og:image:type kept. 2026-12-22: the real cause was two img tags with no src (heroImg, boxImg), which Facebook reads
+     as pictures at the page's own address; fixed below and in app.js (BEFORE this comment blamed a Wix-era Facebook record). -->
+<meta property="og:image" content="https://www.glebecakes.com/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Three of Alanna’s sculpted cakes: an owl, a golden teapot and a horse">
+<meta property="og:locale" content="en_CA">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Bakery",
+ "name": "Sugar: Cakes by Alanna",
+ "url": "https://www.glebecakes.com/",
+ "description": "Custom sculpted, wedding and birthday cakes made to order by Alanna in Alta Vista, Ottawa. The Glebe’s cake baker for more than 25 years.",
+ "image": "https://www.glebecakes.com/og.jpg",
+ "logo": "https://www.glebecakes.com/logo.png",
+ "telephone": "+1-613-851-0048",
+ "email": "alannascakes@gmail.com",
+ "address": {
+  "@type": "PostalAddress",
+  "addressLocality": "Ottawa",
+  "addressRegion": "ON",
+  "addressCountry": "CA"
+ },
+ "areaServed": {
+  "@type": "City",
+  "name": "Ottawa"
+ },
+ "sameAs": [
+  "https://www.instagram.com/the.sugar.cart.ottawa/",
+  "https://www.facebook.com/sugarcakesbyalanna/"
+ ]
+}
+</script>
+<meta name="color-scheme" content="light dark">
+<script>
+/* Runs before the page paints, so it never flashes the wrong colours.
+   No saved choice = follow the visitor's device. */
+(function(){var s=null;try{s=localStorage.getItem('theme')}catch(e){}
+document.documentElement.dataset.theme=s||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})();
+</script>
+<!-- BEFORE: fonts from Google Fonts. WHY: self-hosted, no third-party requests (Bart, 2026-12-20). NOW: fonts.css + fonts/ -->
+<link rel="preload" href="fonts/caprasimo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body><p>Test page.</p></body>
+</html>
