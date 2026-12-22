@@ -38,8 +38,10 @@ Preview locally: `python3 -m http.server 8792 --directory .` and open http://127
 - Google Search Console: done 2026-12-20 in Bart's Google account (domain property glebecakes.com, covers www and cart;
   DNS TXT google-site-verification record at WordPress.com; sitemap submitted, read OK). Bing Webmaster
   Tools: done 2026-12-20, imported from Search Console (signed in with the same Google account, read-only access to
-  Search Console granted), site https://glebecakes.com/, sitemap submitted by hand. Still to do: check a shared link
-  with Facebook's Sharing Debugger.
+  Search Console granted), site https://glebecakes.com/, sitemap submitted by hand. Facebook Sharing Debugger: checked
+  2026-12-22. Its "Invalid Image Content Type" warning came from two `<img>` tags with no src (the hero photo and the
+  photo viewer's picture), which Facebook reads as pictures at the page's own address. The hero now has a real src, and
+  app.js creates the viewer's img. Rule: never leave an `<img>` without src in the HTML.
 
 - Bart or Alanna check the cake descriptions (written from the photos).
 - Test the "Write the email" quote button.
