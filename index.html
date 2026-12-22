@@ -13,7 +13,7 @@
 <meta property="og:title" content="Sugar: Cakes by Alanna | Custom cakes in Ottawa">
 <meta property="og:description" content="Sculpted, wedding and birthday cakes made to order in Alta Vista, Ottawa. Every cake is custom.">
 <!-- 2026-12-20: tried og.jpg?v=2 to clear Facebook's "Invalid Image Content Type" warning; it didn't help, so back to og.jpg.
-     og:image:type kept. 2026-12-22: the real cause was two <img> tags with no src (heroImg, boxImg), which Facebook reads
+     og:image:type kept. 2026-12-22: the real cause was two img tags with no src (heroImg, boxImg), which Facebook reads
      as pictures at the page's own address; fixed below and in app.js (BEFORE this comment blamed a Wix-era Facebook record). -->
 <meta property="og:image" content="https://www.glebecakes.com/og.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -99,7 +99,7 @@ document.documentElement.dataset.theme=s||(matchMedia('(prefers-color-scheme: da
       </div>
       <div class="picker" id="picker" role="group" aria-label="Choose a cake to show"></div>
     </div>
-    <!-- BEFORE: <img id="heroImg"> had no src until app.js filled it. WHY (2026-12-22): Facebook took the empty src as a picture
+    <!-- BEFORE: the img with id heroImg had no src until app.js filled it. WHY (2026-12-22): Facebook took the empty src as a picture
          at the page's own address ("Invalid Image Content Type"). NOW: starts on the owl, the photo app.js shows first. -->
     <div class="hero-photo"><img id="heroImg" src="photos/web/lg/2017-02-10-0494c256.webp" width="900" height="1125" alt="Wide-eyed owl with red and teal feathers, made of cake"></div>
   </section>
@@ -185,7 +185,7 @@ document.documentElement.dataset.theme=s||(matchMedia('(prefers-color-scheme: da
 </footer>
 
 <dialog id="box" aria-label="Cake photo">
-  <!-- BEFORE: <img id="boxImg" alt=""> here, empty until a photo was opened. WHY (2026-12-22): Facebook read the empty src as a
+  <!-- BEFORE: an img with id boxImg and alt="" here, empty until a photo was opened. WHY (2026-12-22): Facebook read the empty src as a
        picture at the page's address. NOW: app.js adds the img at the top of this dialog. -->
   <div class="box-row">
     <button class="btn ghost" id="prev" type="button">Previous</button>
